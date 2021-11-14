@@ -35,9 +35,11 @@ Where,
 
 The loss function is denoted by $ \mathcal{L}_{*} : (\mathcal{\hat{Y}}_{*}, \mathcal{Y_{*}} ) \mapsto \mathbb{R} $, but for the sake of simplicity and completeness the authors also define a **"Expected Loss"**.
 
-$$
+<!-- $$
 \large
 \mathbb{L}_{*} (\Theta, \psi_{*} ; \mathcal{D}_{*}) = \mathbb{E}_{\mathcal{D}} [\, \mathcal{L}_{*} \, (f_{*} \, (x_{*} \, ; \theta, \psi) \,  y_{*} )\, \,]
-$$
+$$ --> 
 
-for the sake of simplicity, one can perceive the expected loss as a mapping, viz. $\mathbb{L}_{*} : \Theta, \Psi_{*} \mapsto \mathbb{R}$
+<div align="center"><img style="background: white;" src="svg/iESJUtrZWz.svg"></div>
+
+for the sake of simplicity, one can perceive the expected loss as a mapping, viz. <!-- $\mathbb{L}_{*} : \Theta, \Psi_{*} \mapsto \mathbb{R}$ --> <img style="transform: translateY(0.1em); background: white;" src="https://render.githubusercontent.com/render/math?math=%5Cmathbb%7BL%7D_%7B*%7D%20%3A%20%5CTheta%2C%20%5CPsi_%7B*%7D%20%5Cmapsto%20%5Cmathbb%7BR%7D">
